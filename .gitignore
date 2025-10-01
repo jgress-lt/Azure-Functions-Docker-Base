@@ -32,7 +32,7 @@ local.settings.json
 # ---- Azurite (local storage emulator) ----
 __blobstorage__/
 __queuestorage__/
-_azurite_db_*
+__azurite_db_*
 
 # ---- IDE / OS ----
 .vscode/
