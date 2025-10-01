@@ -1,0 +1,44 @@
+# ---- Keep secrets & local-only files out of the package ----
+local.settings.json
+
+# ---- Python noise ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+htmlcov/
+.coverage*
+.mypy_cache/
+.pytype/
+.cache/
+.python_packages/
+
+# ---- Environments ----
+.venv/
+venv/
+env/
+ENV/
+.env
+*.env
+
+# ---- Azurite emulator data ----
+__blobstorage__/
+__queuestorage__/
+_azurite_db_*
+
+# ---- SCM / editor ----
+.git/
+.gitignore
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- Docs / dev-only files (safe to exclude from the app package) ----
+README*
+LICENSE*
+*.md
+tests/
+Dockerfile
+.dockerignore
+docker-compose*

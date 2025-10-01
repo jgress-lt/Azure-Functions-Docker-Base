@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pytype/
+.cache/
+
+# ---- Environments / secrets ----
+.venv/
+venv/
+env/
+ENV/
+.env
+*.env
+
+# ---- Azure Functions (local) ----
+local.settings.json
+.python_packages/        # legacy local build output (safe to ignore)
+
+# ---- Azurite (local storage emulator) ----
+__blobstorage__/
+__queuestorage__/
+_azurite_db_*
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# ---- Misc dev artifacts ----
+*.log
+node_modules/
+bin/
+obj/
+
+# ---- Containers (optional) ----
+docker-compose.override.yml

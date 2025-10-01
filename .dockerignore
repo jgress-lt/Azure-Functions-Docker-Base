@@ -1,0 +1,71 @@
+# ---- Secrets / local-only ----
+local.settings.json
+.env
+*.env
+
+# ---- Python cache / build artifacts ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.python_packages/
+.pytest_cache/
+.coverage*
+.mypy_cache/
+.pytype/
+.cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+ENV/
+env/
+
+# ---- Azurite local storage emulator data ----
+__blobstorage__/
+__queuestorage__/
+_azurite_db_*
+Triggers/_azurite_db_*  # in case those live under Triggers/
+
+# ---- SCM / editor / OS noise ----
+.git/
+.git/*
+.gitignore
+.gitattributes
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# ---- Logs & misc dev files ----
+*.log
+*.tmp
+tmp/
+npm-debug.log*
+yarn-error.log*
+
+# ---- Docs / samples / tests (not needed in runtime image) ----
+README*
+LICENSE*
+*.md
+docs/
+examples/
+samples/
+tests/
+
+# ---- Docker / compose aux (keep Dockerfile; ignore local overrides) ----
+docker-compose*.yml
+.dockerignore
+
+# ---- Node (if present in repo for tooling) ----
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
